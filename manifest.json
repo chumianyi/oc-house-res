@@ -19,13 +19,6 @@
       "url": "https://afb104c58108781fe.app.workbuddy.host/oc_house_pack_v1.0.0.zip?sharecode=2KCPW2INWB",
       "available": true,
       "kind": "direct"
-    },
-    {
-      "id": "raw",
-      "name": "分片线路",
-      "url": "https://chumianyi.github.io/oc-house-res/pack/",
-      "available": true,
-      "kind": "direct"
     }
   ],
   "mirrors": [
