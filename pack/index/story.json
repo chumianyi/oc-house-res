@@ -1,0 +1,46 @@
+{
+ "chapters": [
+  {
+   "id": "ch01",
+   "title": "卷一 · 醒来的房间",
+   "subtitle": "第 1—5 章",
+   "chars": 5969,
+   "file": "story/ch01.json"
+  },
+  {
+   "id": "ch02",
+   "title": "卷二 · 回声与缺口",
+   "subtitle": "第 6—10 章",
+   "chars": 12598,
+   "file": "story/ch02.json"
+  },
+  {
+   "id": "ch03",
+   "title": "卷三 · 废稿塔",
+   "subtitle": "第 11—15 章",
+   "chars": 7357,
+   "file": "story/ch03.json"
+  },
+  {
+   "id": "ch04",
+   "title": "卷四 · 天空的裂缝",
+   "subtitle": "第 16—20 章",
+   "chars": 5171,
+   "file": "story/ch04.json"
+  },
+  {
+   "id": "ch05",
+   "title": "卷五 · 新街区",
+   "subtitle": "第 21—25 章",
+   "chars": 4551,
+   "file": "story/ch05.json"
+  },
+  {
+   "id": "ch06",
+   "title": "卷六 · 名字的重量",
+   "subtitle": "第 26—30 章",
+   "chars": 4590,
+   "file": "story/ch06.json"
+  }
+ ]
+}

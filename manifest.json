@@ -1,0 +1,42 @@
+{
+  "packVersion": "1.0.0",
+  "formatVersion": 1,
+  "minFormatVersion": 1,
+  "minAppVersion": "1.0.0",
+  "fileName": "oc_house_pack_v1.0.0.zip",
+  "size": 15095576,
+  "sha256": "a9b75ff661cc4b58ba77e554968048b8648854aaaf51e64ff1b40a1ef1ac5387",
+  "url": "https://chumianyi.github.io/oc-house-res/oc_house_pack_v1.0.0.zip",
+  "rawBase": "https://chumianyi.github.io/oc-house-res/pack/",
+  "releaseDate": "2026-12-01",
+  "notes": "首个正式资源包：六卷剧情 40236 字、十二篇日记、四百件部件、十关跑酷、五首 BGM 与六个音效、九张背景图。",
+  "force": false,
+  "optional": false,
+  "channels": [
+    {
+      "id": "pages",
+      "name": "主线路",
+      "url": "https://chumianyi.github.io/oc-house-res/oc_house_pack_v1.0.0.zip",
+      "available": true,
+      "kind": "direct"
+    }
+  ],
+  "mirrors": [
+    {
+      "id": "workbuddy",
+      "name": "备用线路",
+      "url": "https://afb104c58108781fe.app.workbuddy.host/oc_house_pack_v1.0.0.zip?sharecode=2KCPW2INWB",
+      "available": true,
+      "kind": "direct"
+    },
+    {
+      "id": "xunlei",
+      "name": "迅雷网盘",
+      "url": "",
+      "available": false,
+      "kind": "pan",
+      "note": "本下载通道没有开放哦～"
+    }
+  ],
+  "files": []
+}

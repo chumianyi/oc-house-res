@@ -1,0 +1,39 @@
+{
+ "bgm": [
+  {
+   "id": "main",
+   "file": "audio/bgm_main.mp3",
+   "loop": true
+  },
+  {
+   "id": "parkour",
+   "file": "audio/bgm_parkour.mp3",
+   "loop": true
+  },
+  {
+   "id": "reader",
+   "file": "audio/bgm_reader.mp3",
+   "loop": true
+  },
+  {
+   "id": "diary",
+   "file": "audio/bgm_diary.mp3",
+   "loop": true
+  },
+  {
+   "id": "customize",
+   "file": "audio/bgm_customize.mp3",
+   "loop": true
+  }
+ ],
+ "sfx": {
+  "tap": "audio/sfx_tap.mp3",
+  "jump": "audio/sfx_jump.mp3",
+  "coin": "audio/sfx_coin.mp3",
+  "win": "audio/sfx_win.mp3",
+  "fail": "audio/sfx_fail.mp3",
+  "page": "audio/sfx_page.mp3"
+ },
+ "sampleRate": 44100,
+ "format": "mp3"
+}

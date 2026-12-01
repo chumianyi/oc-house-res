@@ -1,0 +1,143 @@
+{
+ "version": "1",
+ "width": 360,
+ "height": 600,
+ "bones": [
+  {
+   "name": "hips",
+   "parent": null,
+   "x": 180,
+   "y": 292,
+   "rest": 0
+  },
+  {
+   "name": "chest",
+   "parent": "hips",
+   "x": 180,
+   "y": 214,
+   "rest": 0
+  },
+  {
+   "name": "neck",
+   "parent": "chest",
+   "x": 180,
+   "y": 152,
+   "rest": 0
+  },
+  {
+   "name": "head",
+   "parent": "neck",
+   "x": 180,
+   "y": 148,
+   "rest": 0
+  },
+  {
+   "name": "shoulder_l",
+   "parent": "chest",
+   "x": 128,
+   "y": 168,
+   "length": 94,
+   "rest": 0
+  },
+  {
+   "name": "elbow_l",
+   "parent": "shoulder_l",
+   "x": 118,
+   "y": 258,
+   "length": 80,
+   "rest": 0
+  },
+  {
+   "name": "shoulder_r",
+   "parent": "chest",
+   "x": 232,
+   "y": 168,
+   "length": 94,
+   "rest": 0
+  },
+  {
+   "name": "elbow_r",
+   "parent": "shoulder_r",
+   "x": 242,
+   "y": 258,
+   "length": 80,
+   "rest": 0
+  },
+  {
+   "name": "thigh_l",
+   "parent": "hips",
+   "x": 156,
+   "y": 300,
+   "length": 100,
+   "rest": 0
+  },
+  {
+   "name": "shin_l",
+   "parent": "thigh_l",
+   "x": 153,
+   "y": 400,
+   "length": 108,
+   "rest": 0
+  },
+  {
+   "name": "thigh_r",
+   "parent": "hips",
+   "x": 204,
+   "y": 300,
+   "length": 100,
+   "rest": 0
+  },
+  {
+   "name": "shin_r",
+   "parent": "thigh_r",
+   "x": 207,
+   "y": 400,
+   "length": 108,
+   "rest": 0
+  },
+  {
+   "name": "hair_back",
+   "parent": "head",
+   "x": 180,
+   "y": 60,
+   "rest": 0
+  },
+  {
+   "name": "hair_front",
+   "parent": "head",
+   "x": 180,
+   "y": 52,
+   "rest": 0
+  }
+ ],
+ "bindings": {
+  "hair": "hair_back",
+  "eyes": "head",
+  "mouth": "head",
+  "ears": "head",
+  "face": "head",
+  "outfit": "chest",
+  "top": "chest",
+  "bottom": "hips",
+  "shoes": "shin_l",
+  "body": "hips"
+ },
+ "animations": {
+  "idle": {
+   "duration": 4.0,
+   "loop": true,
+   "breath": 1.55,
+   "sway": 0.62
+  },
+  "run": {
+   "duration": 0.63,
+   "loop": true,
+   "cycle": 10.0
+  },
+  "jump": {
+   "duration": 1.0,
+   "loop": true,
+   "float": 3.2
+  }
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "levels": [
+  {
+   "id": "lv01",
+   "name": "第1关 · 纸上走廊",
+   "difficulty": 1,
+   "length": 2987.0
+  },
+  {
+   "id": "lv02",
+   "name": "第2关 · 倾斜的画框",
+   "difficulty": 2,
+   "length": 3593.0
+  },
+  {
+   "id": "lv03",
+   "name": "第3关 · 掉色的台阶",
+   "difficulty": 3,
+   "length": 3914.0
+  },
+  {
+   "id": "lv04",
+   "name": "第4关 · 三只手的工坊",
+   "difficulty": 4,
+   "length": 4477.0
+  },
+  {
+   "id": "lv05",
+   "name": "第5关 · 废稿塔底层",
+   "difficulty": 5,
+   "length": 4963.0
+  },
+  {
+   "id": "lv06",
+   "name": "第6关 · 裂缝之上",
+   "difficulty": 6,
+   "length": 5362.0
+  },
+  {
+   "id": "lv07",
+   "name": "第7关 · 新街区的屋顶",
+   "difficulty": 7,
+   "length": 5932.0
+  },
+  {
+   "id": "lv08",
+   "name": "第8关 · 未干的颜料",
+   "difficulty": 8,
+   "length": 6330.0
+  },
+  {
+   "id": "lv09",
+   "name": "第9关 · 没有名字的桥",
+   "difficulty": 9,
+   "length": 6694.0
+  },
+  {
+   "id": "lv10",
+   "name": "第10关 · 最后一扇门",
+   "difficulty": 10,
+   "length": 7071.0
+  }
+ ]
+}
