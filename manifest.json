@@ -6,7 +6,7 @@
   "fileName": "oc_house_pack_v1.0.0.zip",
   "size": 15095576,
   "sha256": "a9b75ff661cc4b58ba77e554968048b8648854aaaf51e64ff1b40a1ef1ac5387",
-  "url": "https://chumianyi.github.io/oc-house-res/oc_house_pack_v1.0.0.zip",
+  "url": "https://afb104c58108781fe.app.workbuddy.host/oc_house_pack_v1.0.0.zip?sharecode=2KCPW2INWB",
   "rawBase": "https://chumianyi.github.io/oc-house-res/pack/",
   "releaseDate": "2026-12-01",
   "notes": "首个正式资源包：六卷剧情 40236 字、十二篇日记、四百件部件、十关跑酷、五首 BGM 与六个音效、九张背景图。",
@@ -14,21 +14,21 @@
   "optional": false,
   "channels": [
     {
-      "id": "pages",
+      "id": "cdn",
       "name": "主线路",
-      "url": "https://chumianyi.github.io/oc-house-res/oc_house_pack_v1.0.0.zip",
+      "url": "https://afb104c58108781fe.app.workbuddy.host/oc_house_pack_v1.0.0.zip?sharecode=2KCPW2INWB",
+      "available": true,
+      "kind": "direct"
+    },
+    {
+      "id": "raw",
+      "name": "分片线路",
+      "url": "https://chumianyi.github.io/oc-house-res/pack/",
       "available": true,
       "kind": "direct"
     }
   ],
   "mirrors": [
-    {
-      "id": "workbuddy",
-      "name": "备用线路",
-      "url": "https://afb104c58108781fe.app.workbuddy.host/oc_house_pack_v1.0.0.zip?sharecode=2KCPW2INWB",
-      "available": true,
-      "kind": "direct"
-    },
     {
       "id": "xunlei",
       "name": "迅雷网盘",
@@ -36,7 +36,286 @@
       "available": false,
       "kind": "pan",
       "note": "本下载通道没有开放哦～"
+    },
+    {
+      "id": "quark",
+      "name": "夸克网盘",
+      "url": "",
+      "available": false,
+      "kind": "pan",
+      "note": "本下载通道没有开放哦～"
     }
   ],
-  "files": []
+  "files": [
+    {
+      "path": "audio/bgm_customize.mp3",
+      "size": 2497768,
+      "sha256": "4edc08fdf11f9d9a26bc2560a2a812b10cdc01bf1861a396fb1f36a0a951ee02"
+    },
+    {
+      "path": "audio/bgm_diary.mp3",
+      "size": 2369872,
+      "sha256": "3a3ef119dc7f5ce97061f9cd54a1d748d1d8df4a40055af701e773c8ecab3e1e"
+    },
+    {
+      "path": "audio/bgm_main.mp3",
+      "size": 2945820,
+      "sha256": "be1b8f5ff67f2e743f74928504da5531ef86e2cceeca3cea0b638a0dd92f34ea"
+    },
+    {
+      "path": "audio/bgm_parkour.mp3",
+      "size": 2817924,
+      "sha256": "6454c645cc07b4856edd93d44a7ec97fdb65c7193a9897e7a15bf8a269d7f618"
+    },
+    {
+      "path": "audio/bgm_reader.mp3",
+      "size": 2754395,
+      "sha256": "80244a7a351a54ea334f90ce27fd715d72f150c2bc2089af6eabb8eade3441a8"
+    },
+    {
+      "path": "audio/sfx_coin.mp3",
+      "size": 5477,
+      "sha256": "8b90ae65b3b34752b975f388412fcbeac54f7e8082af177480a1df2dffe9e473"
+    },
+    {
+      "path": "audio/sfx_fail.mp3",
+      "size": 10075,
+      "sha256": "edfd19b9b0eb1fe434be7be5515d4bda4560c5ffc6302f877907f6b9ff4076c9"
+    },
+    {
+      "path": "audio/sfx_jump.mp3",
+      "size": 4641,
+      "sha256": "59cec7aea514916744d33b759bc2bd5d6260204c51d2260e43dde005aea51fa6"
+    },
+    {
+      "path": "audio/sfx_page.mp3",
+      "size": 3805,
+      "sha256": "1a40ad9196473c67931e84f31f6406a6171798f8cf118ac9cb0e1454aa281f5c"
+    },
+    {
+      "path": "audio/sfx_tap.mp3",
+      "size": 2551,
+      "sha256": "54753b2d1befcfb6dcbd355d2fc2947f1882975baea8d6a8a1324ae3f1adbdc4"
+    },
+    {
+      "path": "audio/sfx_win.mp3",
+      "size": 15508,
+      "sha256": "923843754809d9914a4070a5c3bbd933264fbd265a1b7fa37578b41b80485497"
+    },
+    {
+      "path": "diary/d01.json",
+      "size": 768,
+      "sha256": "1a9d34ff76ceaad3047dbb1ec25634c9d2a1eff119799d492c4cb9ca502c0476"
+    },
+    {
+      "path": "diary/d02.json",
+      "size": 707,
+      "sha256": "40b33de9aee6ef23667d949f3df1fccb079c2de2e5fcca108d77a6d061f16d80"
+    },
+    {
+      "path": "diary/d03.json",
+      "size": 719,
+      "sha256": "d767f03ec4822899f3ab318e47672c3cea5f7375223bdf1625e8a1c4c1f5debc"
+    },
+    {
+      "path": "diary/d04.json",
+      "size": 692,
+      "sha256": "dda44f0ee481b029e7213e278fb6876591d505c64ce881819344350dd536699a"
+    },
+    {
+      "path": "diary/d05.json",
+      "size": 542,
+      "sha256": "a05e01ff53e1c32f36b7e1b0e1ac57d83a2ef8e690aebbc58919a3509e6397b0"
+    },
+    {
+      "path": "diary/d06.json",
+      "size": 598,
+      "sha256": "59189feca548ff30672a4043bb87b6031c89d910c445d0b533ebfd98c96e4d3e"
+    },
+    {
+      "path": "diary/d07.json",
+      "size": 656,
+      "sha256": "2d4733c80e6143832e224497f21db136cc5b120f3a7cdd8c8f0c80724041080e"
+    },
+    {
+      "path": "diary/d08.json",
+      "size": 545,
+      "sha256": "c54367fd6c681d229f746edab9c51494d4fedd9191cb5ea4fe657bf1fe0f7949"
+    },
+    {
+      "path": "diary/d09.json",
+      "size": 554,
+      "sha256": "dfedab979c56977677c08c8ff0191c7e0536b7b6f0dcf05f94398ff0264054b4"
+    },
+    {
+      "path": "diary/d10.json",
+      "size": 614,
+      "sha256": "a6658b540aea6781b4aea6aa8a8a6508cf890af74c9a92b2b8b14e541dbdc947"
+    },
+    {
+      "path": "diary/d11.json",
+      "size": 605,
+      "sha256": "bf0f27caef8744ef73ccf525e486d361e8f5443b43d73eab9013789998d1bf28"
+    },
+    {
+      "path": "diary/d12.json",
+      "size": 493,
+      "sha256": "14c9368e935209668608176faf31ae0967fac2bda423475870c383e7994f5d66"
+    },
+    {
+      "path": "images/bg_ch01.jpg",
+      "size": 217070,
+      "sha256": "8e17fba822398d63da490e2f55470e99ea2c440258ca853e9bad1f50cb4f80e4"
+    },
+    {
+      "path": "images/bg_ch02.jpg",
+      "size": 159246,
+      "sha256": "8bbdd9f57242d7a765481d8b345cd1b241f406c4cd64bfa9aa7542def0c15fc8"
+    },
+    {
+      "path": "images/bg_ch03.jpg",
+      "size": 292212,
+      "sha256": "b2edf6370889d5ce3d63f401f8cd255c9515efe97f5579b94da71e8191cb0d45"
+    },
+    {
+      "path": "images/bg_ch04.jpg",
+      "size": 224064,
+      "sha256": "8c8beee28b99a8df90fda10c91f3c01c60c8f581779f298346215211b6d7ce63"
+    },
+    {
+      "path": "images/bg_ch05.jpg",
+      "size": 202815,
+      "sha256": "478301879c074d82c722b0df920c4a9a38b591114dbe0c56394d063724a153e6"
+    },
+    {
+      "path": "images/bg_ch06.jpg",
+      "size": 324843,
+      "sha256": "40872da9314589ea2101c10efacc8fa2a1e67d93c5717c2e81c20951968e071b"
+    },
+    {
+      "path": "images/bg_parkour_1.jpg",
+      "size": 344711,
+      "sha256": "27f5a0b6c6e4a203abc585744dc919ec8e39795e4a1fff175a04713f2580d82f"
+    },
+    {
+      "path": "images/bg_parkour_2.jpg",
+      "size": 300924,
+      "sha256": "2231681b9e1f5ec4498a08e2e96292da386d1ff21d043b3eab6c4650167a6fb3"
+    },
+    {
+      "path": "images/bg_parkour_3.jpg",
+      "size": 330741,
+      "sha256": "99b916fad934d7e4e06cde0fad748c11613087fc2ed87c30cb9d7446d40ddaab"
+    },
+    {
+      "path": "index/audio.json",
+      "size": 653,
+      "sha256": "1f6f0703449b4b29a9df899ab977887891f4555677a107aa5bc478c6fb40c696"
+    },
+    {
+      "path": "index/diary.json",
+      "size": 1061,
+      "sha256": "ec54fb7228e35bc9a3484b863a9c7ce541a195e47c1eadef4a2b2c563e427ad0"
+    },
+    {
+      "path": "index/levels.json",
+      "size": 1093,
+      "sha256": "2ca5cc8d470324f32d6c9a544caa8a6debaec0a960f57f7b2a60d648a68c105b"
+    },
+    {
+      "path": "index/parts.json",
+      "size": 78475,
+      "sha256": "28d99eb7a5a924a719107b033701ce31a3caebfd5f56df1d23a7d669d9c82782"
+    },
+    {
+      "path": "index/skeleton.json",
+      "size": 1956,
+      "sha256": "9fb4ab576487301be8bfc69166b41a81d9fed609dfdf70b819b4f388d8eb0c09"
+    },
+    {
+      "path": "index/story.json",
+      "size": 894,
+      "sha256": "c2803b6dc5578a3a39fad0444466b518ccc9f43ecfc67b9a1da9961c4cf16b7a"
+    },
+    {
+      "path": "levels/lv01.json",
+      "size": 1125,
+      "sha256": "f14f0cf9e29cf0ccba325909a2b9c3cbe6c634a034661d9bbab1022d9087add4"
+    },
+    {
+      "path": "levels/lv02.json",
+      "size": 1412,
+      "sha256": "4b936a463943c60dae2547b60bee08d90e65c28d237c0b3d5d372a2543e34e32"
+    },
+    {
+      "path": "levels/lv03.json",
+      "size": 2113,
+      "sha256": "ecd942c1e7ae21b6612d1630185ddf6e01338fc5945232b6e8232f6ebcaad287"
+    },
+    {
+      "path": "levels/lv04.json",
+      "size": 2578,
+      "sha256": "21a422e713c9563f050fa023efa5390c639228d48480346d4825dd75d5289717"
+    },
+    {
+      "path": "levels/lv05.json",
+      "size": 2869,
+      "sha256": "5e3aa77df7a06dee63e54a606dabbd89a57d47f1c4445b3b2d8ab846944f8a7c"
+    },
+    {
+      "path": "levels/lv06.json",
+      "size": 3253,
+      "sha256": "485a1759e6ae30370c50964136a1a1c2664d3322eca98fef4c76c5da2a0232e7"
+    },
+    {
+      "path": "levels/lv07.json",
+      "size": 3436,
+      "sha256": "d96aa0f02fac64496dc0a208e6b5fb1074bccb0aadcb0940a65d46022146185a"
+    },
+    {
+      "path": "levels/lv08.json",
+      "size": 4011,
+      "sha256": "efc2f4dcc922810bb696cf22957f5e28042adc7b1a24b5af449c6263c39a1c8f"
+    },
+    {
+      "path": "levels/lv09.json",
+      "size": 4256,
+      "sha256": "d193838913c5cf35539b0466a4f29608ddecf18f31f22a294ed9bfc59c5763e9"
+    },
+    {
+      "path": "levels/lv10.json",
+      "size": 5323,
+      "sha256": "60cb9f3844d88370177806182ed7d0c82fa6e88183a18d06bf9088dddd75832f"
+    },
+    {
+      "path": "story/ch01.json",
+      "size": 19722,
+      "sha256": "a10fe659c3979de714a912ea59dcdd31841b2ef1fcc193eb67970c6f96f0a486"
+    },
+    {
+      "path": "story/ch02.json",
+      "size": 41557,
+      "sha256": "6227fa89998c68afbfb63c78b400d4077c256901bf44c32ea5215c195efffdb2"
+    },
+    {
+      "path": "story/ch03.json",
+      "size": 24526,
+      "sha256": "abd63f66d54e0ac1cdb10633efb3925ca019e76c0c84ad8b6fb94e3297e3d74d"
+    },
+    {
+      "path": "story/ch04.json",
+      "size": 17559,
+      "sha256": "aeac9bd45d0138e698973fc34cb9414c62cdb27c9fba944724043b70e56f186d"
+    },
+    {
+      "path": "story/ch05.json",
+      "size": 15321,
+      "sha256": "f7cd2e2a7cafa8ee0400f1982f286a66eacd3db56d2f9c3f21659cbc4f05ccc2"
+    },
+    {
+      "path": "story/ch06.json",
+      "size": 15594,
+      "sha256": "43ef5c19f961cea42fd7482ee78c34128d4557ff905d429ea7edb042bd578bed"
+    }
+  ]
 }
